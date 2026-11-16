@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "eintraege": [
+    {
+      "id": "duebel",
+      "titel": "Dübellöcher schließen",
+      "stichwoerter": [
+        "dübel",
+        "bohrloch",
+        "bohrlöcher",
+        "loch"
+      ],
+      "von": 30,
+      "bis": 90,
+      "einheit": "je Raum",
+      "hinweis": "Spachteln und Ausbessern, ohne Streichen"
+    },
+    {
+      "id": "streichen",
+      "titel": "Wände streichen",
+      "stichwoerter": [
+        "fleck",
+        "verschmutz",
+        "nikotin",
+        "vergilbt",
+        "farbe",
+        "bemalt",
+        "streich",
+        "wand",
+        "wände",
+        "decke"
+      ],
+      "von": 150,
+      "bis": 400,
+      "einheit": "je Raum",
+      "hinweis": "Malerarbeiten inkl. Material"
+    },
+    {
+      "id": "tapete",
+      "titel": "Tapete erneuern",
+      "stichwoerter": [
+        "tapete",
+        "tapeten",
+        "abgerissen"
+      ],
+      "von": 250,
+      "bis": 600,
+      "einheit": "je Raum",
+      "hinweis": "Tapezieren und Streichen"
+    },
+    {
+      "id": "teppich",
+      "titel": "Teppichboden ersetzen",
+      "stichwoerter": [
+        "teppich",
+        "brandfleck",
+        "brandloch"
+      ],
+      "von": 25,
+      "bis": 50,
+      "einheit": "je m²",
+      "hinweis": "Abzug nur anteilig nach Alter (Nutzungsdauer etwa 10 Jahre)"
+    },
+    {
+      "id": "parkett",
+      "titel": "Parkett/Laminat ausbessern",
+      "stichwoerter": [
+        "parkett",
+        "laminat",
+        "kratzer",
+        "kerbe",
+        "dielen"
+      ],
+      "von": 60,
+      "bis": 250,
+      "einheit": "je Stelle",
+      "hinweis": "Bei großflächigem Schaden Abschleifen ca. 25–40 €/m²"
+    },
+    {
+      "id": "fliese",
+      "titel": "Fliese ersetzen",
+      "stichwoerter": [
+        "fliese",
+        "fliesen",
+        "gesprungen",
+        "abgeplatzt"
+      ],
+      "von": 80,
+      "bis": 200,
+      "einheit": "je Fliese",
+      "hinweis": "Abhängig davon, ob passende Fliesen vorhanden sind"
+    },
+    {
+      "id": "silikon",
+      "titel": "Silikonfugen erneuern",
+      "stichwoerter": [
+        "silikon",
+        "fuge",
+        "fugen",
+        "schimmel"
+      ],
+      "von": 60,
+      "bis": 180,
+      "einheit": "je Bad",
+      "hinweis": "Bei Schimmel Ursache klären (Lüften oder Bausubstanz)"
+    },
+    {
+      "id": "tuer",
+      "titel": "Tür reparieren oder ersetzen",
+      "stichwoerter": [
+        "tür",
+        "türblatt",
+        "zarge",
+        "türgriff",
+        "drücker"
+      ],
+      "von": 80,
+      "bis": 450,
+      "einheit": "je Tür",
+      "hinweis": "Drücker ab ca. 30 €, Türblatt deutlich mehr"
+    },
+    {
+      "id": "fenster",
+      "titel": "Glasschaden am Fenster",
+      "stichwoerter": [
+        "scheibe",
+        "glas",
+        "fenster",
+        "riss"
+      ],
+      "von": 150,
+      "bis": 600,
+      "einheit": "je Scheibe",
+      "hinweis": "Isolierglas nach Größe"
+    },
+    {
+      "id": "sanitaer",
+      "titel": "Sanitärkeramik ersetzen",
+      "stichwoerter": [
+        "waschbecken",
+        "wc",
+        "toilette",
+        "keramik",
+        "spülkasten",
+        "badewanne",
+        "dusche"
+      ],
+      "von": 200,
+      "bis": 600,
+      "einheit": "je Teil",
+      "hinweis": "Inkl. Montage"
+    },
+    {
+      "id": "heizung",
+      "titel": "Thermostat/Heizkörperventil",
+      "stichwoerter": [
+        "thermostat",
+        "heizkörper",
+        "ventil"
+      ],
+      "von": 40,
+      "bis": 150,
+      "einheit": "je Stück",
+      "hinweis": "Inkl. Montage"
+    },
+    {
+      "id": "elektro",
+      "titel": "Schalter oder Steckdose",
+      "stichwoerter": [
+        "schalter",
+        "steckdose",
+        "lampe",
+        "abdeckung"
+      ],
+      "von": 20,
+      "bis": 80,
+      "einheit": "je Stück",
+      "hinweis": "Nur durch Elektrofachkraft"
+    },
+    {
+      "id": "rollladen",
+      "titel": "Rollladen/Jalousie reparieren",
+      "stichwoerter": [
+        "rollladen",
+        "rolladen",
+        "jalousie",
+        "gurt"
+      ],
+      "von": 50,
+      "bis": 250,
+      "einheit": "je Fenster",
+      "hinweis": "Gurt günstig, Panzer oder Motor teurer"
+    },
+    {
+      "id": "reinigung",
+      "titel": "Endreinigung",
+      "stichwoerter": [
+        "schmutz",
+        "dreck",
+        "reinigung",
+        "ungereinigt",
+        "kalk",
+        "fett"
+      ],
+      "von": 150,
+      "bis": 450,
+      "einheit": "je Wohnung",
+      "hinweis": "Nur wenn nicht besenrein übergeben"
+    }
+  ]
+}
